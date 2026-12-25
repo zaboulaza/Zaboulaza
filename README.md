@@ -28,6 +28,36 @@ Trained at 42 Paris through a project-based curriculum (systems, networking, sof
 
 ---
 
+### 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Inception-of-Things**](https://github.com/zaboulaza/Inception-of-Things-nsmail) | K3s clusters on Vagrant VMs, Ingress routing, and GitOps deployments with Argo CD and a self-hosted GitLab | `Kubernetes` `K3s` `K3d` `Argo CD` `Vagrant` |
+| [**Inception**](https://github.com/zaboulaza/inception) | Private containerized infrastructure — Nginx + TLS, WordPress, MariaDB, each with its own Dockerfile | `Docker` `Nginx` `MariaDB` |
+| [**Webserv**](https://github.com/zaboulaza/WebServe) | Non-blocking HTTP/1.1 server from scratch, with CGI, uploads and virtual servers | `C++98` `HTTP` `epoll` |
+| [**Minishell**](https://github.com/zaboulaza/Minishell-meta) | Bash-like shell — tokenizer, AST, pipes, redirections, heredocs, `&&` / `\|\|` | `C` `Unix processes` `signals` |
+| [**cub3D**](https://github.com/zaboulaza/cub_3d) | Textured 3D raycasting engine, in the spirit of Wolfenstein 3D | `C` `MiniLibX` `DDA` |
+| [**Python for Data Science**](https://github.com/zaboulaza/Piscine_Python) | Image processing, data analysis and plotting exercises | `Python` `NumPy` `Pandas` `Matplotlib` |
+
+**Also built** (code not published here)
+
+- **ft_transcendence** — Full-stack SPA with a CI/CD pipeline · `React` `TypeScript` `PostgreSQL` `Docker` `GitHub Actions`
+- **Cloud-1** — Cloud infrastructure deployment with automation and Linux hardening · `AWS` `Linux` `Bash`
+
+---
+
+### 🐍 My contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaboulaza/Zaboulaza/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zaboulaza/Zaboulaza/output/github-snake.svg" />
+    <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/zaboulaza/Zaboulaza/output/github-snake.svg" />
+  </picture>
+</div>
+
+---
+
 ### 🛠️ Tech stack
 
 **Languages**  
@@ -57,18 +87,6 @@ Trained at 42 Paris through a project-based curriculum (systems, networking, sof
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
----
-
-### 🚀 Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **Inception-of-Things** | Kubernetes cluster (K3s) on VM with GitOps CI/CD via ArgoCD | `Kubernetes` `K3s` `ArgoCD` |
-| **ft_transcendence** | Full-stack SPA with React, PostgreSQL, Docker and CI/CD pipeline | `React` `TypeScript` `Docker` `GitHub Actions` |
-| **Cloud-1** | Cloud infrastructure deployment with automation and Linux hardening | `AWS` `Linux` `Bash` |
-| **Inception** | Private containerized infrastructure — Nginx + TLS, WordPress, MariaDB | `Docker` `Nginx` `MariaDB` |
-| **Webserv** | HTTP/1.1 server from scratch in C++ with I/O multiplexing | `C++` `HTTP` `epoll` |
 
 ---
 
